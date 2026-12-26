@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nginx Load Balancer Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Tieu de Dashboard -->
+        <header>
+            <h1>NGINX LOAD BALANCER DASHBOARD</h1>
+            <p>Giam sat va dieu khien he thong can bang tai</p>
+            <span id="last-update">Dang ket noi...</span>
+        </header>
+
+        <!-- Trang thai hai Web Server -->
+        <section class="server-container">
+
+            <div class="server-card">
+                <h2>WEB SERVER 1</h2>
+                <p>Trang thai: <span id="web1-status">--</span></p>
+                <p>CPU: <strong id="web1-cpu">--</strong>%</p>
+                <p>RAM: <strong id="web1-ram">--</strong> MB</p>
+                <p>Diem tai: <strong id="web1-score">--</strong></p>
+                <p>Trong so: <strong id="web1-weight">--</strong></p>
+            </div>
+
+            <div class="server-card">
+                <h2>WEB SERVER 2</h2>
+                <p>Trang thai: <span id="web2-status">--</span></p>
+                <p>CPU: <strong id="web2-cpu">--</strong>%</p>
+                <p>RAM: <strong id="web2-ram">--</strong> MB</p>
+                <p>Diem tai: <strong id="web2-score">--</strong></p>
+                <p>Trong so: <strong id="web2-weight">--</strong></p>
+            </div>
+
+        </section>
+
+        <!-- Thong tin Nginx -->
+        <section class="nginx-card">
+            <h2>NGINX LOAD BALANCER</h2>
+            <p>Trang thai: <strong id="nginx-status">--</strong></p>
+            <p>Ket noi dang hoat dong: <strong id="nginx-active">--</strong></p>
+            <p>Tong so yeu cau: <strong id="nginx-requests">--</strong></p>
+            <p>Reading: <strong id="nginx-reading">--</strong></p>
+            <p>Writing: <strong id="nginx-writing">--</strong></p>
+            <p>Waiting: <strong id="nginx-waiting">--</strong></p>
+        </section>
+
+        <!-- Thong bao loi -->
+        <p id="error-message"></p>
+
+    </div>
+
+    <!-- Thu vien Socket.IO -->
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+
+    <!-- Ket noi file JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+
+/* Cai dat chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Giao dien nen */
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 30px;
+}
+
+/* Khung chua noi dung */
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Phan tieu de */
+header {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+#last-update {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* Khu vuc hai Web Server */
+.server-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* The thong tin Web Server */
+.server-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.server-card h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.server-card p {
+    margin: 14px 0;
+    font-size: 16px;
+}
+
+.server-card strong {
+    color: #0f172a;
+}
+
+/* Khu vuc Nginx */
+.nginx-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #0f766e;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.nginx-card h2 {
+    color: #0f766e;
+    margin-bottom: 20px;
+}
+
+.nginx-card p {
+    margin: 14px 0;
+    font-size: 16px;
+}
+
+/* Mau sac trang thai */
+.online {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.offline {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.error {
+    color: #d97706;
+    font-weight: bold;
+}
+
+/* Thong bao loi */
+#error-message {
+    color: #dc2626;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Tuong thich voi man hinh nho */
+@media (max-width: 700px) {
+    body {
+        padding: 15px;
+    }
+
+    .server-container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+}
